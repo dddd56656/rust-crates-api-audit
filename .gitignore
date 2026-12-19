@@ -1,0 +1,10 @@
+/target
+*.pdb
+.env
+.env.*
+!.env.example
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db

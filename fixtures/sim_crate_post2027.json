@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "schema_note": "Simulated post-2027-02-01 payload based on the 2026-12-18 Rust Lang Blog announcement. versions, keywords, and categories are omitted by default. Other fields are illustrative synthetic placeholders.",
+  "crate": {
+    "id": "example-crate",
+    "name": "example-crate",
+    "max_version": "0.25.0",
+    "description": "Synthetic crate metadata fixture for offline crates.io API simulation."
+  }
+}

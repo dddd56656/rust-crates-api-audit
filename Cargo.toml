@@ -1,0 +1,21 @@
+[package]
+name = "crates-api-audit"
+version = "0.1.0"
+edition = "2021"
+description = "Offline scanner and pagination simulator for crates.io API 2027-02-01 breaking changes"
+license = "MIT"
+repository = "https://github.com/dddd56656/rust-crates-api-audit"
+
+[lib]
+name = "crates_api_audit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "crates-api-audit"
+path = "src/main.rs"
+
+[dependencies]
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+walkdir = "2"
